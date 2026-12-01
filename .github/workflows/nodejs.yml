@@ -30,9 +30,6 @@ jobs:
             ${{ runner.os }}-node-
 
       - run: npm i
-      
-      - run: npm run test:nestjs
-
   npm_test:
     needs: [build]
     runs-on: ubuntu-latest
@@ -43,7 +40,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version-file: '.nvmrc'
-
+      - run: npm i
       - run: npm test
     
   nest_test:
@@ -57,6 +54,7 @@ jobs:
         with:
           node-version-file: '.nvmrc'
 
+      - run: npm i
       - run: npm run test:nestjs
     
 
