@@ -30,6 +30,7 @@ afterAll(async () => {
   nock.enableNetConnect();
 });
 
+//j'ai changé ce fichier hehe
 // ️️️Here we just exemplifies a simple route and the setup of Nest.js.
 // To learn about testing patterns of real-world app, look at the main example under "example-application/test" folder
 describe('/api', () => {
